@@ -1,0 +1,1 @@
+print("Hello, My Name is Snezhana Homenko, Group: CA50-1-22")
